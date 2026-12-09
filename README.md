@@ -95,12 +95,12 @@ idiomas:   [Español (nativo), Inglés (B1)]
 <td align="center" width="33%">
 <img src="assets/stellar.png" height="120" alt="Stellar" /><br/>
 <b>Stellar</b><br/>
-<sub>Blockchain · Desarrollo</sub>
+<sub>Desarrollo de proyectos blockchain · 2025 — 2026</sub>
 </td>
 <td align="center" width="33%">
 <img src="assets/gob.jpg" height="120" alt="Gobierno de Emiliano Zapata" /><br/>
 <b>Gobierno de Emiliano Zapata</b><br/>
-<sub>Administración 2025 – 2027</sub>
+<sub>2025 — 2027</sub>
 </td>
 <td align="center" width="33%">
 <img src="https://img.shields.io/badge/SICAPEZ-Agua_Potable-0e75b6?style=for-the-badge&logo=droplet&logoColor=white" alt="SICAPEZ" /><br/><br/>
@@ -171,9 +171,9 @@ timeline
     title Trayectoria
     2022 - 2023 : Analista de Datos · Sector Gobierno
     2023 - 2025 : Tech Lead · CDS UTEZ
-                : Proyecto con Stellar · Blockchain
     2025 - 2026 : Full Stack · Levsek
-                : Gobierno de Emiliano Zapata
+                : Proyectos blockchain · Stellar
+    2025 - 2027 : Gobierno de Emiliano Zapata
     2026 - Hoy : Full Stack · SICAPEZ
                 : CEO · IF-Tech-Solutions
 ```
@@ -259,7 +259,7 @@ Desarrollos de innovación y tecnología.
 | | Logro |
 |---|---|
 | 🥇 | Proyecto **premiado a nivel nacional** en Morelos (Stellar × Gobierno del Estado). |
-| ⭐ | Desarrollo con tecnología **blockchain** junto a **Stellar**. |
+| ⭐ | Desarrollo de varios proyectos **blockchain** con **Stellar** (2025 — 2026). |
 | 🌎 | Representación de proyectos en **Argentina y Panamá**. |
 | 📐 | Liderazgo técnico bajo estándares de calidad **MoProSoft** y **CMMI**. |
 | 🏛️ | Plataformas de **impacto ciudadano** desarrolladas e implementadas. |
