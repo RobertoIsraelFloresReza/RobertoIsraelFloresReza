@@ -152,6 +152,7 @@ idiomas:   [Español (nativo), Inglés (B1)]
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Stellar](https://img.shields.io/badge/Stellar-000000?style=for-the-badge&logo=stellar&logoColor=white)
 ![Blockchain](https://img.shields.io/badge/Blockchain-7c4dff?style=for-the-badge&logo=ethereum&logoColor=white)
+![Alexa Skills](https://img.shields.io/badge/Alexa_Skills-00CAFF?style=for-the-badge&logo=amazonalexa&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![App Inventor](https://img.shields.io/badge/App_Inventor-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -176,6 +177,7 @@ flowchart LR
     B -. offline .-> F[Sincronización]
     F -.-> C
     C --> I[Blockchain · Stellar]
+    C --> L[Alexa Skills · Voz]
 ```
 
 ```mermaid
@@ -330,6 +332,7 @@ Creación de videojuegos con **Unity** y uso de **App Inventor** para enseñar a
 | 🌐 | **Cisco Packet Tracer**, redes y simulación |
 | 🔧 | **Jenkins**, integración y entrega continua |
 | 🎮 | **Unity** y **App Inventor**, videojuegos y enseñanza de programación |
+| 🗣️ | **Alexa Skills**, asistentes de voz |
 | 📈 | **JasperReports** y **Grafana**, reportes y dashboards |
 | 🐘 | **PostgreSQL** y **Supabase**, bases de datos |
 
