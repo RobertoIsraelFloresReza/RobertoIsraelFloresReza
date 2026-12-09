@@ -69,7 +69,7 @@
       </text>
       <text x="500" y="152" font-size="46" font-weight="bold" fill="url(#neon)" filter="url(#glow)">ROBERTO ISRAEL FLORES</text>
       <text x="500" y="196" font-size="22" fill="#e6f1ff" letter-spacing="4">FULL STACK DEVELOPER · TECH LEAD</text>
-      <text x="500" y="238" font-size="16" fill="#8fb4ff" letter-spacing="2">CEO @ IF-Tech-Solutions  |  Software Architecture  |  Cloud  |  AI</text>
+      <text x="500" y="238" font-size="16" fill="#8fb4ff" letter-spacing="2">CEO @ IF-Tech-Solutions  |  Blockchain · Stellar  |  Cloud  |  AI</text>
       <text x="500" y="282" font-size="13" fill="#00e5ff" fill-opacity="0.8" letter-spacing="3">
         ● SYSTEM ONLINE
         <animate attributeName="fill-opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>

@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Roberto Israel Flores Reza" />
 
 <a href="https://github.com/RobertoIsraelFloresReza">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=45&lines=CEO+%40+IF-Tech-Solutions+%F0%9F%9A%80;Ingeniero+en+Desarrollo+de+Software;Analista+de+Datos+%F0%9F%93%8A;PWAs+%7C+Backend+robusto+%7C+Cloud+%7C+IA+%F0%9F%A4%96;Proyecto+premiado+a+nivel+nacional+%F0%9F%8F%86" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=45&lines=CEO+%40+IF-Tech-Solutions+%F0%9F%9A%80;Blockchain+%26+Stellar+%E2%AD%90;Ingeniero+en+Desarrollo+de+Software;Analista+de+Datos+%F0%9F%93%8A;PWAs+%7C+Backend+robusto+%7C+Cloud+%7C+IA+%F0%9F%A4%96;Proyecto+premiado+a+nivel+nacional+%F0%9F%8F%86" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -13,6 +13,10 @@
 <img src="logo-levsek.png" height="90" alt="Levsek" />
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="Logo-utez.png" height="90" alt="UTEZ" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="assets/stellar.png" height="90" alt="Stellar" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="assets/gob.jpg" height="90" alt="Gobierno de Emiliano Zapata" />
 
 <br/><br/>
 
@@ -54,7 +58,7 @@ rol:       CEO @ IF-Tech-Solutions
            Full Stack Developer | Tech Lead
 ubicación: Morelos, México 🇲🇽
 enfoque:   [Arquitectura, PWAs, Backend,
-            Cloud, Datos, IA]
+            Cloud, Blockchain, Datos, IA]
 sectores:  [Gobierno, Sector privado]
 idiomas:   [Español (nativo), Inglés (B1)]
 ```
@@ -72,19 +76,36 @@ idiomas:   [Español (nativo), Inglés (B1)]
 <table>
 <tr>
 <td align="center" width="33%">
-<img src="if.jpeg" height="110" alt="IF-Tech-Solutions" /><br/>
+<img src="if.jpeg" height="120" alt="IF-Tech-Solutions" /><br/>
 <b>IF-Tech-Solutions</b><br/>
 <sub>CEO</sub>
 </td>
 <td align="center" width="33%">
-<img src="logo-levsek.png" height="110" alt="Levsek" /><br/>
+<img src="logo-levsek.png" height="120" alt="Levsek" /><br/>
 <b>Levsek</b><br/>
 <sub>Full Stack Developer · Remoto</sub>
 </td>
 <td align="center" width="33%">
-<img src="Logo-utez.png" height="110" alt="UTEZ" /><br/>
+<img src="Logo-utez.png" height="120" alt="UTEZ" /><br/>
 <b>UTEZ</b><br/>
 <sub>Tech Lead · Centro de Desarrollo de Software</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<img src="assets/stellar.png" height="120" alt="Stellar" /><br/>
+<b>Stellar</b><br/>
+<sub>Blockchain · Desarrollo</sub>
+</td>
+<td align="center" width="33%">
+<img src="assets/gob.jpg" height="120" alt="Gobierno de Emiliano Zapata" /><br/>
+<b>Gobierno de Emiliano Zapata</b><br/>
+<sub>Administración 2025 – 2027</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/SICAPEZ-Agua_Potable-0e75b6?style=for-the-badge&logo=droplet&logoColor=white" alt="SICAPEZ" /><br/><br/>
+<b>SICAPEZ</b><br/>
+<sub>Full Stack Developer</sub>
 </td>
 </tr>
 </table>
@@ -97,17 +118,30 @@ idiomas:   [Español (nativo), Inglés (B1)]
 
 <div align="center">
 
+<img src="assets/stack-orbit.svg" width="85%" alt="Órbita del stack tecnológico" />
+
+<br/>
+
 **Lenguajes**
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,py,cs,php,kotlin,rust&perline=8&theme=dark" alt="Lenguajes" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,py,cs,cpp,php,kotlin,rust,dart&perline=10&theme=dark" alt="Lenguajes" />
 
-**Frameworks**
+**Frameworks y mobile**
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,nestjs,spring,flutter&perline=5&theme=dark" alt="Frameworks" />
 
-**Cloud, herramientas y diseño**
+**Cloud, DevOps y herramientas**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman,figma&perline=7&theme=dark" alt="Cloud y herramientas" />
+<img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,git,github,linux,postman,figma&perline=8&theme=dark" alt="Cloud y herramientas" />
+
+<br/>
+
+![Dokploy](https://img.shields.io/badge/Dokploy-000000?style=for-the-badge&logo=docker&logoColor=00e5ff)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Stellar](https://img.shields.io/badge/Stellar-000000?style=for-the-badge&logo=stellar&logoColor=white)
+![Blockchain](https://img.shields.io/badge/Blockchain-7c4dff?style=for-the-badge&logo=ethereum&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 </div>
 
@@ -123,7 +157,9 @@ flowchart LR
     C --> E[Análisis de datos]
     B -. offline .-> F[Sincronización]
     F -.-> C
-    C --> G[AWS · Docker · CI/CD]
+    C --> G[AWS · Docker · Dokploy]
+    G --> H[Cloudflare · CDN / DNS / Seguridad]
+    C --> I[Blockchain · Stellar]
 ```
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -135,7 +171,9 @@ timeline
     title Trayectoria
     2022 - 2023 : Analista de Datos · Sector Gobierno
     2023 - 2025 : Tech Lead · CDS UTEZ
+                : Proyecto con Stellar · Blockchain
     2025 - 2026 : Full Stack · Levsek
+                : Gobierno de Emiliano Zapata
     2026 - Hoy : Full Stack · SICAPEZ
                 : CEO · IF-Tech-Solutions
 ```
@@ -221,6 +259,7 @@ Desarrollos de innovación y tecnología.
 | | Logro |
 |---|---|
 | 🥇 | Proyecto **premiado a nivel nacional** en Morelos (Stellar × Gobierno del Estado). |
+| ⭐ | Desarrollo con tecnología **blockchain** junto a **Stellar**. |
 | 🌎 | Representación de proyectos en **Argentina y Panamá**. |
 | 📐 | Liderazgo técnico bajo estándares de calidad **MoProSoft** y **CMMI**. |
 | 🏛️ | Plataformas de **impacto ciudadano** desarrolladas e implementadas. |
