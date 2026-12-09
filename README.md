@@ -134,6 +134,10 @@ idiomas:   [Español (nativo), Inglés (B1)]
 
 <img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,git,github,linux,postman,figma&perline=8&theme=dark" alt="Cloud y herramientas" />
 
+**Bases de datos**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&perline=3&theme=dark" alt="Bases de datos" />
+
 <br/>
 
 ![Dokploy](https://img.shields.io/badge/Dokploy-000000?style=for-the-badge&logo=docker&logoColor=00e5ff)
@@ -142,6 +146,8 @@ idiomas:   [Español (nativo), Inglés (B1)]
 ![Blockchain](https://img.shields.io/badge/Blockchain-7c4dff?style=for-the-badge&logo=ethereum&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 </div>
 
@@ -153,7 +159,7 @@ idiomas:   [Español (nativo), Inglés (B1)]
 flowchart LR
     A[Cliente / Ciudadano] --> B[PWA · React / Flutter]
     B --> C[API · NestJS / Spring Boot]
-    C --> D[(Base de datos)]
+    C --> D[(MySQL · PostgreSQL · Supabase)]
     C --> E[Análisis de datos]
     B -. offline .-> F[Sincronización]
     F -.-> C
@@ -262,7 +268,27 @@ Desarrollos de innovación y tecnología.
 | ⭐ | Desarrollo de varios proyectos **blockchain** con **Stellar** (2025 — 2026). |
 | 🌎 | Representación de proyectos en **Argentina y Panamá**. |
 | 📐 | Liderazgo técnico bajo estándares de calidad **MoProSoft** y **CMMI**. |
+| 📜 | Certificado en **Android Studio** y en **MySQL (Oracle)**. |
 | 🏛️ | Plataformas de **impacto ciudadano** desarrolladas e implementadas. |
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 📜 `certificaciones`
+
+<div align="center">
+
+| | Certificación / conocimiento |
+|---|---|
+| 🤖 | **Android Studio**, certificado |
+| 🐬 | **MySQL**, certificación de **Oracle** |
+| 🌐 | **Cisco Packet Tracer**, redes y simulación |
+| 🐘 | **PostgreSQL** y **Supabase**, bases de datos en producción |
+
+![Oracle](https://img.shields.io/badge/Oracle-MySQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Android](https://img.shields.io/badge/Android_Studio-Certificado-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
