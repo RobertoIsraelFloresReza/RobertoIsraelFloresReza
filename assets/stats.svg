@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190">
+<defs><filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g transform="translate(125 85)">
+<rect x="-110" y="-75" width="220" height="165" rx="14" fill="#0a0f1f" stroke="#00e5ff" stroke-opacity="0.35"/>
+<circle r="48" fill="none" stroke="#00e5ff" stroke-opacity="0.15" stroke-width="7"/>
+<circle r="48" fill="none" stroke="#00e5ff" stroke-width="7" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6" transform="rotate(-90)" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="301.6" to="60.3" dur="2s" begin="0.0s" fill="freeze"/></circle>
+<text y="9" text-anchor="middle" font-family="Courier New, Menlo, monospace" font-size="30" font-weight="bold" fill="#00e5ff" opacity="0">4+<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.4s" fill="freeze"/></text>
+<text y="78" text-anchor="middle" font-family="Courier New, Menlo, monospace" font-size="12" fill="#8fb4ff" letter-spacing="2">AÑOS DE EXPERIENCIA</text></g>
+<g transform="translate(375 85)">
+<rect x="-110" y="-75" width="220" height="165" rx="14" fill="#0a0f1f" stroke="#7c4dff" stroke-opacity="0.35"/>
+<circle r="48" fill="none" stroke="#7c4dff" stroke-opacity="0.15" stroke-width="7"/>
+<circle r="48" fill="none" stroke="#7c4dff" stroke-width="7" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6" transform="rotate(-90)" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="301.6" to="120.6" dur="2s" begin="0.3s" fill="freeze"/></circle>
+<text y="9" text-anchor="middle" font-family="Courier New, Menlo, monospace" font-size="30" font-weight="bold" fill="#7c4dff" opacity="0">6<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.7s" fill="freeze"/></text>
+<text y="78" text-anchor="middle" font-family="Courier New, Menlo, monospace" font-size="12" fill="#8fb4ff" letter-spacing="2">ORGANIZACIONES</text></g>
+<g transform="translate(625 85)">
+<rect x="-110" y="-75" width="220" height="165" rx="14" fill="#0a0f1f" stroke="#27c93f" stroke-opacity="0.35"/>
+<circle r="48" fill="none" stroke="#27c93f" stroke-opacity="0.15" stroke-width="7"/>
+<circle r="48" fill="none" stroke="#27c93f" stroke-width="7" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6" transform="rotate(-90)" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="301.6" to="30.2" dur="2s" begin="0.6s" fill="freeze"/></circle>
+<text y="9" text-anchor="middle" font-family="Courier New, Menlo, monospace" font-size="30" font-weight="bold" fill="#27c93f" opacity="0">10<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="1.0s" fill="freeze"/></text>
+<text y="78" text-anchor="middle" font-family="Courier New, Menlo, monospace" font-size="12" fill="#8fb4ff" letter-spacing="2">LENGUAJES</text></g>
+<g transform="translate(875 85)">
+<rect x="-110" y="-75" width="220" height="165" rx="14" fill="#0a0f1f" stroke="#ffbd2e" stroke-opacity="0.35"/>
+<circle r="48" fill="none" stroke="#ffbd2e" stroke-opacity="0.15" stroke-width="7"/>
+<circle r="48" fill="none" stroke="#ffbd2e" stroke-width="7" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6" transform="rotate(-90)" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="301.6" to="150.8" dur="2s" begin="0.8999999999999999s" fill="freeze"/></circle>
+<text y="9" text-anchor="middle" font-family="Courier New, Menlo, monospace" font-size="30" font-weight="bold" fill="#ffbd2e" opacity="0">2<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="1.2999999999999998s" fill="freeze"/></text>
+<text y="78" text-anchor="middle" font-family="Courier New, Menlo, monospace" font-size="12" fill="#8fb4ff" letter-spacing="2">CERTIFICACIONES</text></g>
+</svg>

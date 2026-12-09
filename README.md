@@ -1,22 +1,26 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Roberto Israel Flores Reza" />
+<img src="assets/banner.svg" width="100%" alt="Roberto Israel Flores Reza · Full Stack Developer · Tech Lead" />
 
 <a href="https://github.com/RobertoIsraelFloresReza">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=45&lines=CEO+%40+IF-Tech-Solutions+%F0%9F%9A%80;Blockchain+%26+Stellar+%E2%AD%90;Ingeniero+en+Desarrollo+de+Software;Analista+de+Datos+%F0%9F%93%8A;PWAs+%7C+Backend+robusto+%7C+Cloud+%7C+IA+%F0%9F%A4%96;Proyecto+premiado+a+nivel+nacional+%F0%9F%8F%86" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=45&lines=CEO+%40+IF-Tech-Solutions+%F0%9F%9A%80;Ingeniero+en+Desarrollo+de+Software;Analista+de+Datos+%F0%9F%93%8A;Blockchain+%26+Stellar+%E2%AD%90;PWAs+%7C+Backend+%7C+Cloud+%7C+DevOps+%7C+IA+%F0%9F%A4%96;Videojuegos+con+Unity+%F0%9F%8E%AE;Proyecto+premiado+a+nivel+nacional+%F0%9F%8F%86" alt="Typing SVG" />
 </a>
 
-<br/><br/>
+<br/>
 
-<img src="if.jpeg" height="90" alt="IF-Tech-Solutions" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="logo-levsek.png" height="90" alt="Levsek" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="Logo-utez.png" height="90" alt="UTEZ" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="assets/stellar.png" height="90" alt="Stellar" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="assets/gob.jpg" height="90" alt="Gobierno de Emiliano Zapata" />
+<img src="assets/stats.svg" width="100%" alt="Resumen: 4+ años de experiencia, 6 organizaciones, 10 lenguajes, 2 certificaciones" />
+
+<br/>
+
+<img src="if.jpeg" height="80" alt="IF-Tech-Solutions" />
+&nbsp;&nbsp;&nbsp;
+<img src="logo-levsek.png" height="80" alt="Levsek" />
+&nbsp;&nbsp;&nbsp;
+<img src="Logo-utez.png" height="80" alt="UTEZ" />
+&nbsp;&nbsp;&nbsp;
+<img src="assets/stellar.png" height="80" alt="Stellar" />
+&nbsp;&nbsp;&nbsp;
+<img src="assets/gob.jpg" height="80" alt="Gobierno de Emiliano Zapata" />
 
 <br/><br/>
 
@@ -37,9 +41,9 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 👨‍💻 `perfil.profesional`
+<img src="assets/h-perfil.svg" width="100%" alt="01 · Perfil profesional" />
 
 <table>
 <tr>
@@ -58,7 +62,8 @@ rol:       CEO @ IF-Tech-Solutions
            Full Stack Developer | Tech Lead
 ubicación: Morelos, México 🇲🇽
 enfoque:   [Arquitectura, PWAs, Backend,
-            Cloud, Blockchain, Datos, IA]
+            Cloud, DevOps, Blockchain,
+            Datos, IA, Videojuegos]
 sectores:  [Gobierno, Sector privado]
 idiomas:   [Español (nativo), Inglés (B1)]
 ```
@@ -67,9 +72,9 @@ idiomas:   [Español (nativo), Inglés (B1)]
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 🏢 `organizaciones`
+<img src="assets/h-organizaciones.svg" width="100%" alt="02 · Organizaciones" />
 
 <div align="center">
 
@@ -112,9 +117,9 @@ idiomas:   [Español (nativo), Inglés (B1)]
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 🛠️ `stack.tecnologico`
+<img src="assets/h-stack.svg" width="100%" alt="03 · Stack tecnológico" />
 
 <div align="center">
 
@@ -126,13 +131,13 @@ idiomas:   [Español (nativo), Inglés (B1)]
 
 <img src="https://skillicons.dev/icons?i=java,js,ts,py,cs,cpp,php,kotlin,rust,dart&perline=10&theme=dark" alt="Lenguajes" />
 
-**Frameworks y mobile**
+**Frameworks, mobile y videojuegos**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,nestjs,spring,flutter&perline=5&theme=dark" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,nestjs,spring,flutter,androidstudio,unity&perline=7&theme=dark" alt="Frameworks" />
 
 **Cloud, DevOps y herramientas**
 
-<img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,git,github,linux,postman,figma&perline=8&theme=dark" alt="Cloud y herramientas" />
+<img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,jenkins,git,github,linux,postman,figma&perline=9&theme=dark" alt="Cloud y herramientas" />
 
 **Bases de datos**
 
@@ -141,9 +146,12 @@ idiomas:   [Español (nativo), Inglés (B1)]
 <br/>
 
 ![Dokploy](https://img.shields.io/badge/Dokploy-000000?style=for-the-badge&logo=docker&logoColor=00e5ff)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Stellar](https://img.shields.io/badge/Stellar-000000?style=for-the-badge&logo=stellar&logoColor=white)
 ![Blockchain](https://img.shields.io/badge/Blockchain-7c4dff?style=for-the-badge&logo=ethereum&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![App Inventor](https://img.shields.io/badge/App_Inventor-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
@@ -151,9 +159,9 @@ idiomas:   [Español (nativo), Inglés (B1)]
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 🧠 `arquitectura.de.trabajo`
+<img src="assets/h-devops.svg" width="100%" alt="04 · Arquitectura y DevOps" />
 
 ```mermaid
 flowchart LR
@@ -163,14 +171,22 @@ flowchart LR
     C --> E[Análisis de datos]
     B -. offline .-> F[Sincronización]
     F -.-> C
-    C --> G[AWS · Docker · Dokploy]
-    G --> H[Cloudflare · CDN / DNS / Seguridad]
     C --> I[Blockchain · Stellar]
 ```
 
-<img src="assets/divider.svg" width="100%" alt="" />
+```mermaid
+flowchart LR
+    A[Git / GitHub] --> B[Jenkins · CI/CD]
+    B --> C[Pruebas y build]
+    C --> D[Docker]
+    D --> E[Dokploy · Despliegue]
+    E --> F[Cloudflare · DNS / CDN / Seguridad]
+    F --> G[Usuarios]
+```
 
-## 💼 `experiencia.profesional`
+<br/>
+
+<img src="assets/h-experiencia.svg" width="100%" alt="05 · Experiencia profesional" />
 
 ```mermaid
 timeline
@@ -197,6 +213,11 @@ timeline
 - Soluciones de software empresarial para clientes nacionales e internacionales.
 - Trabajo con equipos multidisciplinarios en modalidad remota.
 
+### 🔹 Desarrollo de proyectos blockchain · Stellar
+`2025 — 2026`
+
+- Desarrollo de varios proyectos junto a Stellar sobre tecnología blockchain.
+
 ### 🔹 Full Stack Developer & Tech Lead · Centro de Desarrollo de Software (CDS), UTEZ
 `2023 — 2025`
 
@@ -211,9 +232,9 @@ timeline
 - Análisis de información institucional para reportes y apoyo en la toma de decisiones.
 - Documentación oficial y manejo de expedientes con discreción y confidencialidad.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 🚀 `proyectos.destacados`
+<img src="assets/h-proyectos.svg" width="100%" alt="06 · Proyectos destacados" />
 
 <table>
 <tr>
@@ -248,6 +269,17 @@ Plataforma de vinculación laboral para estudiantes y egresados.
 </td>
 <td width="50%" valign="top">
 
+### ⭐ Proyectos blockchain · Stellar
+Varios proyectos desarrollados junto a Stellar (2025 — 2026).
+
+![Blockchain](https://img.shields.io/badge/Blockchain-7c4dff?style=flat-square&logo=stellar&logoColor=white)
+![Stellar](https://img.shields.io/badge/Stellar-00e5ff?style=flat-square&labelColor=0a0f1f)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🔬 Proyectos CEMITT
 Desarrollos de innovación y tecnología.
 
@@ -255,12 +287,21 @@ Desarrollos de innovación y tecnología.
 ![I+D](https://img.shields.io/badge/I%2BD-00e5ff?style=flat-square&labelColor=0a0f1f)
 
 </td>
+<td width="50%" valign="top">
+
+### 🎮 Videojuegos y aprendizaje
+Creación de videojuegos con **Unity** y uso de **App Inventor** para enseñar a programar.
+
+![Unity](https://img.shields.io/badge/Unity-7c4dff?style=flat-square&logo=unity&logoColor=white)
+![App Inventor](https://img.shields.io/badge/App_Inventor-00e5ff?style=flat-square&labelColor=0a0f1f)
+
+</td>
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 🏆 `logros`
+<img src="assets/h-logros.svg" width="100%" alt="07 · Logros y reconocimientos" />
 
 | | Logro |
 |---|---|
@@ -271,9 +312,9 @@ Desarrollos de innovación y tecnología.
 | 📜 | Certificado en **Android Studio** y en **MySQL (Oracle)**. |
 | 🏛️ | Plataformas de **impacto ciudadano** desarrolladas e implementadas. |
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 📜 `certificaciones`
+<img src="assets/h-certificaciones.svg" width="100%" alt="08 · Certificaciones" />
 
 <div align="center">
 
@@ -282,7 +323,9 @@ Desarrollos de innovación y tecnología.
 | 🤖 | **Android Studio**, certificado |
 | 🐬 | **MySQL**, certificación de **Oracle** |
 | 🌐 | **Cisco Packet Tracer**, redes y simulación |
-| 🐘 | **PostgreSQL** y **Supabase**, bases de datos en producción |
+| 🔧 | **Jenkins**, integración y entrega continua |
+| 🎮 | **Unity** y **App Inventor**, videojuegos y enseñanza de programación |
+| 🐘 | **PostgreSQL** y **Supabase**, bases de datos |
 
 ![Oracle](https://img.shields.io/badge/Oracle-MySQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Android](https://img.shields.io/badge/Android_Studio-Certificado-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
@@ -290,9 +333,9 @@ Desarrollos de innovación y tecnología.
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 🎓 `formacion.academica`
+<img src="assets/h-formacion.svg" width="100%" alt="09 · Formación académica" />
 
 | Grado | Institución |
 |---|---|
@@ -301,9 +344,9 @@ Desarrollos de innovación y tecnología.
 
 **Idiomas:** 🇲🇽 Español (nativo) · 🇺🇸 Inglés (B1)
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 📊 `actividad.github`
+<img src="assets/h-actividad.svg" width="100%" alt="10 · Actividad en GitHub" />
 
 <div align="center">
 
@@ -319,11 +362,11 @@ Desarrollos de innovación y tecnología.
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
+
+<img src="assets/h-contacto.svg" width="100%" alt="11 · Contacto" />
 
 <div align="center">
-
-### 📫 `contacto`
 
 ¿Tienes un proyecto o una idea? Escríbeme por [LinkedIn](https://linkedin.com/in/israel-flores-144703395) o a [roberrezaflores@gmail.com](mailto:roberrezaflores@gmail.com).
 

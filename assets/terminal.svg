@@ -22,7 +22,7 @@
     </g>
     <g opacity="0"><set attributeName="opacity" to="1" begin="2.8s" fill="freeze"/>
       <text x="28" y="194" fill="#27c93f">$ <tspan fill="#e6f1ff">ls stack/</tspan></text>
-      <text x="28" y="218" fill="#b388ff">java ts python c++ rust flutter nestjs spring aws docker cloudflare</text>
+      <text x="28" y="218" fill="#b388ff">java ts python c++ rust flutter nestjs unity aws docker jenkins</text>
     </g>
     <g opacity="0"><set attributeName="opacity" to="1" begin="4s" fill="freeze"/>
       <text x="28" y="250" fill="#27c93f">$ <tspan fill="#e6f1ff">status</tspan> <tspan fill="#ffbd2e">● listo para construir algo grande</tspan></text>
