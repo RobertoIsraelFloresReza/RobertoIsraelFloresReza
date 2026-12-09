@@ -1,16 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Roberto%20Israel%20Flores&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Tech%20Lead&descAlignY=60&descSize=20" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=280&section=header&text=Roberto%20Israel%20Flores%20Reza&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Ingeniero%20en%20Desarrollo%20de%20Software%20%C2%B7%20Analista%20de%20Datos&descAlignY=58&descSize=18" alt="Banner" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=700&height=45&lines=Construyo+software+escalable+%F0%9F%9A%80;Full+Stack+Developer+%7C+Tech+Lead;Arquitectura+de+Software+%26+Cloud+%E2%98%81%EF%B8%8F;PWAs+%7C+Backend+robusto+%7C+IA+%F0%9F%A4%96" alt="Typing SVG" />
+<a href="https://github.com/RobertoIsraelFloresReza">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=760&height=45&lines=CEO+%40+IF-Tech-Solutions+%F0%9F%9A%80;Full+Stack+Developer+%7C+Tech+Lead;Arquitectura+de+Software+%26+Cloud+%E2%98%81%EF%B8%8F;PWAs+%7C+Backend+robusto+%7C+IA+%F0%9F%A4%96;Proyecto+premiado+a+nivel+nacional+%F0%9F%8F%86" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=RobertoIsraelFloresReza&label=Visitas&color=0e75b6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/RobertoIsraelFloresReza?label=Seguidores&style=for-the-badge&logo=github&color=2c5364)
-![Location](https://img.shields.io/badge/Temixco,_Morelos-MX-success?style=for-the-badge&logo=googlemaps&logoColor=white)
+<img src="if.jpeg" height="90" alt="IF-Tech-Solutions" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="logo-levsek.png" height="90" alt="Levsek" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="Logo-utez.png" height="90" alt="UTEZ" />
+
+<br/><br/>
+
+![Visitas](https://komarev.com/ghpvc/?username=RobertoIsraelFloresReza&label=Visitas&color=0e75b6&style=for-the-badge)
+![Seguidores](https://img.shields.io/github/followers/RobertoIsraelFloresReza?label=Seguidores&style=for-the-badge&logo=github&color=2c5364)
+![Ubicación](https://img.shields.io/badge/Morelos,_M%C3%A9xico-%F0%9F%87%B2%F0%9F%87%BD-success?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Estado](https://img.shields.io/badge/Estado-Disponible_para_proyectos-brightgreen?style=for-the-badge)
 
 <br/>
 
@@ -22,18 +31,61 @@
 
 ---
 
-## 👨‍💻 Sobre mí
+## 👨‍💻 Perfil profesional
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+Profesional multidisciplinario con formación en ingeniería y experiencia en el sector público y privado. Combino conocimientos técnicos en desarrollo de sistemas y análisis de datos con atención al ciudadano, liderazgo de equipos y gestión de proyectos.
+
+Oriento mi trabajo al servicio, con visión estratégica y compromiso institucional.
+
+</td>
+<td width="45%" valign="top">
 
 ```yaml
 nombre:    Roberto Israel Flores Reza
-rol:       Full Stack Developer | Tech Lead
-ubicación: Temixco, Morelos, México 🇲🇽
-enfoque:   [Arquitectura de Software, PWAs, Backend, Cloud, IA]
+rol:       CEO @ IF-Tech-Solutions
+           Full Stack Developer | Tech Lead
+ubicación: Morelos, México 🇲🇽
+enfoque:   [Arquitectura, PWAs, Backend,
+            Cloud, Datos, IA]
 sectores:  [Gobierno, Sector privado]
 idiomas:   [Español (nativo), Inglés (B1)]
 ```
 
-Desarrollador Full Stack con experiencia liderando equipos y creando soluciones escalables para gobierno y sector privado. Me especializo en arquitectura de software, PWAs, backend robusto y tecnologías cloud.
+</td>
+</tr>
+</table>
+
+---
+
+## 🏢 Empresas y organizaciones
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="if.jpeg" height="110" alt="IF-Tech-Solutions" /><br/>
+<b>IF-Tech-Solutions</b><br/>
+<sub>CEO</sub>
+</td>
+<td align="center" width="33%">
+<img src="logo-levsek.png" height="110" alt="Levsek" /><br/>
+<b>Levsek</b><br/>
+<sub>Full Stack Developer · Remoto</sub>
+</td>
+<td align="center" width="33%">
+<img src="Logo-utez.png" height="110" alt="UTEZ" /><br/>
+<b>UTEZ</b><br/>
+<sub>Tech Lead · Centro de Desarrollo de Software</sub>
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
@@ -49,62 +101,114 @@ Desarrollador Full Stack con experiencia liderando equipos y creando soluciones 
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,nestjs,spring,flutter&perline=5" alt="Frameworks" />
 
-**Cloud & Herramientas**
+**Cloud, herramientas y datos**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux&perline=5" alt="Cloud y herramientas" />
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman,figma&perline=7" alt="Cloud y herramientas" />
 
 </div>
 
 ---
 
-## 💼 Experiencia
+## 💼 Experiencia profesional
 
-| Empresa | Rol | Lo que hice |
-|---|---|---|
-| 🏛️ **CDS, UTEZ** | Full Stack Developer & Tech Lead | Liderazgo técnico bajo estándares MoProSoft y CMMI. Plataformas escalables. Caja Web y Bolsa de Trabajo UTEZ. |
-| 💧 **SICAPEZ** | Full Stack Developer | SIGTA (PWA) para agua potable. Optimización de operaciones offline. Administración de infraestructura hidráulica. |
-| 🌐 **Levsek** | Full Stack Developer (Remoto) | Software empresarial con equipos multidisciplinarios. |
+### 🔹 Full Stack Developer · SICAPEZ (Sistema de Agua Potable)
+`Enero 2026 — Actualidad`
+
+- Desarrollo del **SIGTA** (Sistema Integral de Gestión Tarifaria de Agua), una aplicación web progresiva orientada al servicio ciudadano.
+- Optimización de operaciones **offline** para dar continuidad al servicio.
+- Colaboración con áreas operativas en la administración de infraestructura hidráulica municipal.
+
+### 🔹 Full Stack Developer (Remoto) · Levsek
+`2025 — 2026`
+
+- Soluciones de software empresarial para clientes nacionales e internacionales.
+- Trabajo con equipos multidisciplinarios en modalidad remota.
+
+### 🔹 Full Stack Developer & Tech Lead · Centro de Desarrollo de Software (CDS), UTEZ
+`2023 — 2025`
+
+- Liderazgo técnico de equipos de desarrollo bajo estándares **MoProSoft** y **CMMI**.
+- Diseño e implementación de la **Caja Web** y la **Bolsa de Trabajo UTEZ**.
+- Proyecto premiado a nivel nacional con Stellar y el Gobierno del Estado de Morelos, con representación en Argentina y Panamá.
+
+### 🔹 Auxiliar Administrativo y Analista de Datos · Sector Gobierno (Registro de Marcas)
+`2022 — 2023`
+
+- Atención directa a la ciudadanía en trámites de registro de marcas.
+- Análisis de información institucional para reportes y apoyo en la toma de decisiones.
+- Documentación oficial y manejo de expedientes con discreción y confidencialidad.
 
 ---
 
 ## 🚀 Proyectos destacados
 
-| Proyecto | Descripción |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💧 SIGTA
+Sistema de gestión tarifaria de agua potable. PWA con soporte offline para el servicio ciudadano.
+
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+![Offline](https://img.shields.io/badge/Offline--first-2c5364?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 💳 Caja Web
+Plataforma institucional de pagos de la UTEZ.
+
+![Web](https://img.shields.io/badge/Plataforma-Institucional-0e75b6?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💼 Bolsa de Trabajo UTEZ
+Plataforma de vinculación laboral para estudiantes y egresados.
+
+![Web](https://img.shields.io/badge/Plataforma-Institucional-0e75b6?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 Proyectos CEMITT
+Desarrollos de innovación y tecnología.
+
+![Innovación](https://img.shields.io/badge/Innovaci%C3%B3n-203a43?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏆 Logros y reconocimientos
+
+- 🥇 Proyecto **premiado a nivel nacional** en Morelos (Stellar × Gobierno del Estado).
+- 🌎 Representación de proyectos en **Argentina y Panamá**.
+- 📐 Liderazgo técnico bajo estándares de calidad **MoProSoft** y **CMMI**.
+- 🏛️ Plataformas de **impacto ciudadano** desarrolladas e implementadas.
+
+---
+
+## 🎓 Formación académica
+
+| Grado | Institución |
 |---|---|
-| 💧 **SIGTA** | Sistema de gestión de agua potable, PWA con soporte offline. |
-| 💳 **Caja Web** | Plataforma de pagos de la UTEZ. |
-| 💼 **Bolsa de Trabajo UTEZ** | Plataforma de vinculación laboral. |
-| 🔬 **Proyectos CEMITT** | Desarrollos de innovación y tecnología. |
+| 🎓 Ingeniería en Desarrollo de Software | Universidad Tecnológica Emiliano Zapata (UTEZ) |
+| 🎓 TSU en Tecnologías de la Información | Universidad Tecnológica Emiliano Zapata (UTEZ) |
+
+**Idiomas:** 🇲🇽 Español (nativo) · 🇺🇸 Inglés (B1)
 
 ---
 
-## 🎓 Educación
-
-- 🎓 **Ingeniería en Desarrollo de Software**, UTEZ
-- 🎓 **TSU en Tecnologías de la Información**, UTEZ
-
----
-
-## 📊 Estadísticas de GitHub
+## 📊 Actividad en GitHub
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=RobertoIsraelFloresReza&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Estadísticas" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RobertoIsraelFloresReza&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes" />
-
-<img src="https://streak-stats.demolab.com/?user=RobertoIsraelFloresReza&theme=tokyonight&hide_border=true" alt="Racha" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RobertoIsraelFloresReza&theme=tokyo-night&hide_border=true&area=true" alt="Gráfica de actividad" width="95%" />
-
-</div>
-
----
-
-## 🏆 Trofeos
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=RobertoIsraelFloresReza&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trofeos" />
+<img src="https://streak-stats.demolab.com/?user=RobertoIsraelFloresReza&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
 
 </div>
 
