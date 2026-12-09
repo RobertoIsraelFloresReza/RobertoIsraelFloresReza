@@ -137,7 +137,7 @@ idiomas:   [Español (nativo), Inglés (B1)]
 
 **Cloud, DevOps y herramientas**
 
-<img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,jenkins,git,github,linux,postman,figma&perline=9&theme=dark" alt="Cloud y herramientas" />
+<img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,jenkins,grafana,git,github,linux,postman,figma&perline=10&theme=dark" alt="Cloud y herramientas" />
 
 **Bases de datos**
 
@@ -147,6 +147,8 @@ idiomas:   [Español (nativo), Inglés (B1)]
 
 ![Dokploy](https://img.shields.io/badge/Dokploy-000000?style=for-the-badge&logo=docker&logoColor=00e5ff)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![JasperReports](https://img.shields.io/badge/JasperReports-1F6FB2?style=for-the-badge&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Stellar](https://img.shields.io/badge/Stellar-000000?style=for-the-badge&logo=stellar&logoColor=white)
 ![Blockchain](https://img.shields.io/badge/Blockchain-7c4dff?style=for-the-badge&logo=ethereum&logoColor=white)
@@ -169,6 +171,8 @@ flowchart LR
     B --> C[API · NestJS / Spring Boot]
     C --> D[(MySQL · PostgreSQL · Supabase)]
     C --> E[Análisis de datos]
+    E --> J[JasperReports · Reportes]
+    E --> K[Grafana · Dashboards]
     B -. offline .-> F[Sincronización]
     F -.-> C
     C --> I[Blockchain · Stellar]
@@ -182,6 +186,7 @@ flowchart LR
     D --> E[Dokploy · Despliegue]
     E --> F[Cloudflare · DNS / CDN / Seguridad]
     F --> G[Usuarios]
+    E --> H[Grafana · Monitoreo]
 ```
 
 <br/>
@@ -325,6 +330,8 @@ Creación de videojuegos con **Unity** y uso de **App Inventor** para enseñar a
 | 🌐 | **Cisco Packet Tracer**, redes y simulación |
 | 🔧 | **Jenkins**, integración y entrega continua |
 | 🎮 | **Unity** y **App Inventor**, videojuegos y enseñanza de programación |
+| 📈 | **JasperReports** y **Grafana**, reportes y dashboards |
+| 📈 | **JasperReports** y **Grafana**, reportes y dashboards |
 | 🐘 | **PostgreSQL** y **Supabase**, bases de datos |
 
 ![Oracle](https://img.shields.io/badge/Oracle-MySQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
