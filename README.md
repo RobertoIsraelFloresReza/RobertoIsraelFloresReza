@@ -331,7 +331,6 @@ Creación de videojuegos con **Unity** y uso de **App Inventor** para enseñar a
 | 🔧 | **Jenkins**, integración y entrega continua |
 | 🎮 | **Unity** y **App Inventor**, videojuegos y enseñanza de programación |
 | 📈 | **JasperReports** y **Grafana**, reportes y dashboards |
-| 📈 | **JasperReports** y **Grafana**, reportes y dashboards |
 | 🐘 | **PostgreSQL** y **Supabase**, bases de datos |
 
 ![Oracle](https://img.shields.io/badge/Oracle-MySQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
